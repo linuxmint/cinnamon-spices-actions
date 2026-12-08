@@ -1,0 +1,202 @@
+# CONVERT IMAGE FORMAT
+# This file is put in the public domain.
+# el-amine-404, 2024
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: convert-image-format@el-amine-404 0.2.1\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-11-17 16:19+0000\n"
+"PO-Revision-Date: \n"
+"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"Language-Team: \n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#. metadata.json->description
+#. metadata.json->name
+msgid "Convert Image Format"
+msgstr "Convertir lo format d'imatge"
+
+#. convert-image-format.sh:20
+msgid "Convert Image(s) Format"
+msgstr "Convertir lo format de l'imatge(s)"
+
+#. convert-image-format.sh:21
+msgid "Choose the format to convert the image(s) to:"
+msgstr "Causissètz lo format de destinacion dels imatges :"
+
+#. convert-image-format.sh:22
+msgid "Select"
+msgstr "Seleccionar"
+
+#. convert-image-format.sh:23
+msgid "Format"
+msgstr "Format"
+
+#. convert-image-format.sh:24
+msgid "Description"
+msgstr "Descripcion"
+
+#. convert-image-format.sh:27
+msgid ""
+"You have selected multiple images and chosen GIF as the format.\\n\\nDo you "
+"want to merge them into a single animated GIF?"
+msgstr ""
+"Avètz seleccionat mantun imatge e causit GIF coma format.\\n\\nLas volètz "
+"fusionar en un sol GIF animat ?"
+
+#. convert-image-format.sh:28
+msgid "Save GIF As"
+msgstr "Enregistrar GIF coma"
+
+#. convert-image-format.sh:31
+msgid "Advanced VTracer Options"
+msgstr "Opcions VTracer avançadas"
+
+#. convert-image-format.sh:32
+msgid "Configure how the bitmap is traced into vectors"
+msgstr "Configuratz cossí l'imatge bitmap es convertís en vectors"
+
+#. convert-image-format.sh:33
+msgid "Mode"
+msgstr "Mòde"
+
+#. convert-image-format.sh:34
+msgid "Color Mode"
+msgstr "Mòde de colors"
+
+#. convert-image-format.sh:35
+msgid "Clustering"
+msgstr "Gropament"
+
+#. convert-image-format.sh:36
+msgid "Filter Speckle (Cleaner) [0-128]"
+msgstr "Filtre pigalha (netejador) [0-128]"
+
+#. convert-image-format.sh:37
+msgid "Color Precision (More accurate)"
+msgstr "Precision de la color (Mai precís)"
+
+#. convert-image-format.sh:38
+msgid "Gradient Step (Less layers) [0-128]"
+msgstr "Etapa del degradat (mens de jaces)[0-128]"
+
+#. convert-image-format.sh:39
+msgid "Curve fitting"
+msgstr "Ajustament de corba"
+
+#. convert-image-format.sh:40
+msgid "Corner Threshold (Smoother) [0-180]"
+msgstr "Sulhet de caire (mai doç) [0-180]"
+
+#. convert-image-format.sh:41
+msgid "Segment Length (More coarse) [3.5-10]"
+msgstr "Longor de segment (mai grossièr) [3.5-10]"
+
+#. convert-image-format.sh:42
+msgid "Splice Threshold (Less accurate) (0-180)"
+msgstr "Sulhet de joncion (mens precís) (0-180)"
+
+#. convert-image-format.sh:43
+msgid "Preset"
+msgstr "Prereglatge"
+
+#. convert-image-format.sh:46
+msgid "Converting Images"
+msgstr "Conversion dels imatges"
+
+#. convert-image-format.sh:47
+msgid "Processing..."
+msgstr "Tractament..."
+
+#. convert-image-format.sh:49
+msgid "Converting: %s"
+msgstr "Conversion : %s"
+
+#. convert-image-format.sh:51
+msgid "Extracting PDF: %s"
+msgstr "Extraccion PDF : %s"
+
+#. convert-image-format.sh:54
+msgid "PDF to Image Conversion"
+msgstr "Conversion PDF en imatge"
+
+#. convert-image-format.sh:55
+msgid ""
+"Enter the required details for conversion.\\n\\nNote: Leaving fields empty "
+"will apply default values."
+msgstr ""
+"Picatz las informacions necessàrias per la conversion.\\n\\nNòta : se "
+"daissatz de camps voids, s'aplicaràn las valors per defaut."
+
+#. convert-image-format.sh:56
+msgid "Format (default: png)"
+msgstr "Format (per defaut : png)"
+
+#. convert-image-format.sh:58
+msgid "Resolution / DPI (default: 300)"
+msgstr "Resolucion / PPP (per defaut : 300)"
+
+#. convert-image-format.sh:59
+msgid "First Page (default: 1)"
+msgstr "Primièr pagina (per defaut : 1)"
+
+#. convert-image-format.sh:60
+msgid "Last Page (default: last page of document)"
+msgstr "Darrièra pagina (per defaut : la darrièra pagina del document)"
+
+#. convert-image-format.sh:61
+msgid ""
+"You have selected multiple images and chosen PDF as the format.\\n\\nDo you "
+"want to merge them into a single PDF document?\\n(Click 'No' to convert them "
+"to separate PDF files)"
+msgstr ""
+"Avètz seleccionat mantun imatge e causit PDF coma format.\\n\\n Los volètz "
+"fusionar en un sol document PDF? \\n(Clicatz « Non » per los convertir en "
+"fichièrs PDF separats)"
+
+#. convert-image-format.sh:62
+msgid "Save Merged PDF As"
+msgstr "Enregistrar lo PDF fusionat coma"
+
+#. convert-image-format.sh:63
+msgid "Merge into single PDF"
+msgstr "Fusionar dins un sol PDF"
+
+#. convert-image-format.sh:64
+msgid "Keep separate PDFs"
+msgstr "Servar de PDF separats"
+
+#. convert-image-format.sh:67
+msgid "Conversion Errors"
+msgstr "Errors de conversion"
+
+#. convert-image-format.sh:68
+msgid "The following files were skipped (unsupported format):"
+msgstr "Los fichièrs seguents son estats ignorats (format incompatible) :"
+
+#. convert-image-format.sh:69
+msgid "Missing dependency:"
+msgstr "Dependéncia absenta :"
+
+#. convert-image-format.sh:70
+msgid "The program 'xenity' is required."
+msgstr "Lo programa « xenity » es requerit."
+
+#. convert-image-format.sh:72
+msgid "Missing tool '%s'. Required for: %s"
+msgstr "Aisina « %s » absenta. Requerida per : %s"
+
+#. convert-image-format@el-amine-404.nemo_action.in->Name
+msgid "Convert image(s) to another format"
+msgstr "Convertir d’imatges dins un autre format"
+
+#. convert-image-format@el-amine-404.nemo_action.in->Comment
+msgid "Convert %F to another format"
+msgstr "Convertir %F dins un autre format"

@@ -1,0 +1,56 @@
+# SOME DESCRIPTIVE TITLE.
+# This file is put in the public domain.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: paste-into-file@anaximeno 1.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-04-26 23:36-0600\n"
+"PO-Revision-Date: 2026-12-07 15:42+0100\n"
+"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"Language-Team: \n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#. metadata.json->name
+#. paste-into-file@anaximeno.nemo_action.in->Name
+#: text.py:13
+msgid "Paste into file"
+msgstr "Pegar coma un fichièr"
+
+#: text.py:15
+msgid "File name:"
+msgstr "Nom de fichièrs :"
+
+#: text.py:17
+msgid "Invalid file name!"
+msgstr "Nom de fichièr invalid !"
+
+#: text.py:19
+msgid "No content found in clipboard. Operation cancelled."
+msgstr ""
+"Cap de contengut pas trobat dins lo quichapapièrs. Operacion anullada."
+
+#: text.py:22
+msgid "Paste to the end of the file"
+msgstr "Pegar a la fin del fichièr"
+
+#: text.py:24
+msgid "Replace the content of the file"
+msgstr "Remplaçar lo contengut del fichièr"
+
+#: text.py:26
+#, python-format
+msgid "File '%s' already exists."
+msgstr "Lo fichièr « %s » existís ja."
+
+#. metadata.json->description
+#. paste-into-file@anaximeno.nemo_action.in->Comment
+msgid "Paste clipboard content into a file."
+msgstr "Pegar lo contengut del quichapapièrs dins un fichièr."

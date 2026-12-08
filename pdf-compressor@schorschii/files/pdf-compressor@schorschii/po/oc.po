@@ -1,0 +1,40 @@
+# SOME DESCRIPTIVE TITLE.
+# This file is put in the public domain.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: pdf-compressor@schorschii 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-02-05 15:00-0500\n"
+"PO-Revision-Date: 2026-12-07 16:00+0100\n"
+"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"Language-Team: \n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#. metadata.json->description
+msgid "Quickly compress PDF files for e.g. sending it via email"
+msgstr ""
+"Compressatz rapidament de fichièrs PDF per los enviar per email per exemple"
+
+#. metadata.json->name
+msgid "Compress PDF"
+msgstr "Compressar lo PDF"
+
+#. Name
+msgid "Compress PDF(s)"
+msgstr "Compressar los PDF"
+
+#. Comment
+msgid ""
+"Compresses the selected PDF files and saves it with suffix '.compressed' "
+"(e.g. to send it via email)"
+msgstr ""
+"Compresa los fichièrs PDF seleccionats e los enregistrar amb lo sufix "
+"« .compressed » (per exemple per mandadís per email)"
