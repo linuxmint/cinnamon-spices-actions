@@ -1,0 +1,30 @@
+# Korean translation for send-via-bluetooth@asgharalitaj
+# This file is put in the public domain.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: send-via-bluetooth@asgharalitaj 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-07-19 14:14-0400\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Send file(s) via bluetooth"
+msgstr "블루투스로 파일을 보냅니다"
+
+#. metadata.json->name
+#. send-via-bluetooth@asgharalitaj.nemo_action.in->Name
+msgid "Send via Bluetooth"
+msgstr "블루투스로 보내기"
+
+#. send-via-bluetooth@asgharalitaj.nemo_action.in->Comment
+msgid "Send via Bluetooth: %F"
+msgstr "블루투스로 보내기: %F"

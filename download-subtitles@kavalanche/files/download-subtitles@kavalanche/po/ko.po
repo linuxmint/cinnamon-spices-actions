@@ -1,0 +1,27 @@
+# Korean translation for download-subtitles@kavalanche
+# Copyright (C) 2026
+# This file is distributed under the same license as the download-subtitles@kavalanche package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: download-subtitles@kavalanche\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-31 20:09+0100\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+#. Comment
+msgid "Download subtitles for selected video file(s) with qnapi"
+msgstr "qnapi로 선택한 동영상 파일의 자막을 다운로드합니다"
+
+#. metadata.json->name
+#. Name
+msgid "Download subtitles"
+msgstr "자막 다운로드"

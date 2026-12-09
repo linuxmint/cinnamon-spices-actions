@@ -1,0 +1,32 @@
+# Korean translation for pdf-compressor@schorschii
+# This file is put in the public domain.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pdf-compressor@schorschii 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/issues\n"
+"POT-Creation-Date: 2024-02-05 15:00-0500\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Quickly compress PDF files for e.g. sending it via email"
+msgstr "이메일 전송 등의 용도로 PDF 파일을 빠르게 압축합니다"
+
+#. metadata.json->name
+msgid "Compress PDF"
+msgstr "PDF 압축"
+
+#. Name
+msgid "Compress PDF(s)"
+msgstr "PDF 압축"
+
+#. Comment
+msgid "Compresses the selected PDF files and saves it with suffix '.compressed' (e.g. to send it via email)"
+msgstr "선택한 PDF 파일을 압축하고 이름 끝에 '.compressed'를 붙여 저장합니다(예: 이메일 전송용)."

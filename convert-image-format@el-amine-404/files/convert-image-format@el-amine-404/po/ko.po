@@ -1,0 +1,196 @@
+# Korean translation for convert-image-format@el-amine-404
+# This file is put in the public domain.
+# el-amine-404, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: convert-image-format@el-amine-404 0.2.1\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-11-17 16:19+0000\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+#. metadata.json->name
+msgid "Convert Image Format"
+msgstr "이미지 형식 변환"
+
+#. convert-image-format.sh:20
+msgid "Convert Image(s) Format"
+msgstr "이미지 형식 변환"
+
+#. convert-image-format.sh:21
+msgid "Choose the format to convert the image(s) to:"
+msgstr "이미지를 변환할 형식을 선택하세요:"
+
+#. convert-image-format.sh:22
+msgid "Select"
+msgstr "선택"
+
+#. convert-image-format.sh:23
+msgid "Format"
+msgstr "형식"
+
+#. convert-image-format.sh:24
+msgid "Description"
+msgstr "설명"
+
+#. convert-image-format.sh:27
+msgid ""
+"You have selected multiple images and chosen GIF as the format.\\n\\nDo you "
+"want to merge them into a single animated GIF?"
+msgstr "여러 이미지를 선택하고 변환 형식을 GIF로 지정했습니다.\\n\\n하나의 애니메이션 GIF로 합치시겠습니까?"
+
+#. convert-image-format.sh:28
+msgid "Save GIF As"
+msgstr "GIF를 다른 이름으로 저장"
+
+#. convert-image-format.sh:31
+msgid "Advanced VTracer Options"
+msgstr "VTracer 고급 옵션"
+
+#. convert-image-format.sh:32
+msgid "Configure how the bitmap is traced into vectors"
+msgstr "비트맵의 윤곽을 추적하여 벡터로 변환하는 방식을 설정하세요"
+
+#. convert-image-format.sh:33
+msgid "Mode"
+msgstr "모드"
+
+#. convert-image-format.sh:34
+msgid "Color Mode"
+msgstr "색상 모드"
+
+#. convert-image-format.sh:35
+msgid "Clustering"
+msgstr "군집화"
+
+#. convert-image-format.sh:36
+msgid "Filter Speckle (Cleaner) [0-128]"
+msgstr "미세 잡점 제거(더 깔끔하게) [0-128]"
+
+#. convert-image-format.sh:37
+msgid "Color Precision (More accurate)"
+msgstr "색상 정밀도(정확도 향상)"
+
+#. convert-image-format.sh:38
+msgid "Gradient Step (Less layers) [0-128]"
+msgstr "그라데이션 간격(레이어 수 감소) [0-128]"
+
+#. convert-image-format.sh:39
+msgid "Curve fitting"
+msgstr "곡선 근사 방식"
+
+#. convert-image-format.sh:40
+msgid "Corner Threshold (Smoother) [0-180]"
+msgstr "모서리 임계값(더 부드럽게) [0-180]"
+
+#. convert-image-format.sh:41
+msgid "Segment Length (More coarse) [3.5-10]"
+msgstr "선분 길이(더 거칠게) [3.5-10]"
+
+#. convert-image-format.sh:42
+msgid "Splice Threshold (Less accurate) (0-180)"
+msgstr "연결 임계값(정확도 감소) (0-180)"
+
+#. convert-image-format.sh:43
+msgid "Preset"
+msgstr "사전 설정"
+
+#. convert-image-format.sh:46
+msgid "Converting Images"
+msgstr "이미지 변환 중"
+
+#. convert-image-format.sh:47
+msgid "Processing..."
+msgstr "처리 중..."
+
+#. convert-image-format.sh:49
+msgid "Converting: %s"
+msgstr "변환 중: %s"
+
+#. convert-image-format.sh:51
+msgid "Extracting PDF: %s"
+msgstr "PDF 페이지를 이미지로 변환 중: %s"
+
+#. convert-image-format.sh:54
+msgid "PDF to Image Conversion"
+msgstr "PDF를 이미지로 변환"
+
+#. convert-image-format.sh:55
+msgid ""
+"Enter the required details for conversion.\\n\\nNote: Leaving fields empty "
+"will apply default values."
+msgstr "변환에 필요한 정보를 입력하세요.\\n\\n참고: 항목을 비워 두면 기본값이 적용됩니다."
+
+#. convert-image-format.sh:56
+msgid "Format (default: png)"
+msgstr "형식(기본값: png)"
+
+#. convert-image-format.sh:58
+msgid "Resolution / DPI (default: 300)"
+msgstr "해상도 / DPI(기본값: 300)"
+
+#. convert-image-format.sh:59
+msgid "First Page (default: 1)"
+msgstr "시작 페이지(기본값: 1)"
+
+#. convert-image-format.sh:60
+msgid "Last Page (default: last page of document)"
+msgstr "끝 페이지(기본값: 문서의 마지막 페이지)"
+
+#. convert-image-format.sh:61
+msgid ""
+"You have selected multiple images and chosen PDF as the format.\\n\\nDo you "
+"want to merge them into a single PDF document?\\n(Click 'No' to convert them "
+"to separate PDF files)"
+msgstr ""
+"여러 이미지를 선택하고 변환 형식을 PDF로 지정했습니다.\\n\\n하나의 PDF 문서로 합치시겠습니까?\\n(각각 별도의 PDF 파일로 "
+"변환하려면 'PDF를 개별 파일로 저장'을 클릭하세요)"
+
+#. convert-image-format.sh:62
+msgid "Save Merged PDF As"
+msgstr "합친 PDF를 다른 이름으로 저장"
+
+#. convert-image-format.sh:63
+msgid "Merge into single PDF"
+msgstr "하나의 PDF로 합치기"
+
+#. convert-image-format.sh:64
+msgid "Keep separate PDFs"
+msgstr "PDF를 개별 파일로 저장"
+
+#. convert-image-format.sh:67
+msgid "Conversion Errors"
+msgstr "변환 오류"
+
+#. convert-image-format.sh:68
+msgid "The following files were skipped (unsupported format):"
+msgstr "다음 파일은 지원하지 않는 형식이므로 건너뛰었습니다:"
+
+#. convert-image-format.sh:69
+msgid "Missing dependency:"
+msgstr "필요한 프로그램이 없습니다:"
+
+#. convert-image-format.sh:70
+msgid "The program 'xenity' is required."
+msgstr "'xenity' 프로그램이 필요합니다."
+
+#. convert-image-format.sh:72
+msgid "Missing tool '%s'. Required for: %s"
+msgstr "'%s' 도구가 없습니다. %s 작업에 필요합니다."
+
+#. convert-image-format@el-amine-404.nemo_action.in->Name
+msgid "Convert image(s) to another format"
+msgstr "이미지를 다른 형식으로 변환"
+
+#. convert-image-format@el-amine-404.nemo_action.in->Comment
+msgid "Convert %F to another format"
+msgstr "%F 파일을 다른 형식으로 변환합니다"

@@ -1,0 +1,31 @@
+# Korean translation for make-file-reveal@RutarAndriy
+# This file is put in the public domain.
+# RutarAndriy, 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: make-file-reveal@RutarAndriy 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2025-02-14 19:32+0200\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Displays previously hidden files"
+msgstr "숨겨진 파일을 표시합니다"
+
+#. metadata.json->name
+#. make-file-reveal@RutarAndriy.nemo_action.in->Name
+msgid "Make file reveal"
+msgstr "파일 숨김 해제"
+
+#. make-file-reveal@RutarAndriy.nemo_action.in->Comment
+msgid "Make file %f reveal"
+msgstr "%f 파일의 숨김을 해제합니다"

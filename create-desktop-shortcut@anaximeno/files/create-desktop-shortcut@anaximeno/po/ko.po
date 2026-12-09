@@ -1,0 +1,45 @@
+# Korean translation for create-desktop-shortcut@anaximeno
+# This file is put in the public domain.
+# anaximeno, 2023
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: create-desktop-shortcut@anaximeno 1.6.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2025-01-20 16:24-0100\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->name
+#. create-desktop-shortcut@anaximeno.nemo_action.in->Name
+#. text.py:13
+msgid "Create a desktop shortcut"
+msgstr "바탕 화면에 바로 가기 만들기"
+
+#. text.py:15
+msgid "Couldn't create all shortcuts!"
+msgstr "만들지 못한 바로 가기가 있습니다!"
+
+#. text.py:18
+msgid ""
+"Some items already exist with the same name in the desktop folder, should "
+"they be overridden? (Overridden items in the desktop folder will be sent to "
+"the trash.)"
+msgstr "바탕 화면 폴더에 이름이 같은 항목이 이미 있습니다. 덮어쓰시겠습니까? (기존 항목은 휴지통으로 이동합니다.)"
+
+#. metadata.json->description
+msgid ""
+"Creates a shortcut of folders, applications, files, and others, on the "
+"desktop folder."
+msgstr "폴더, 앱, 파일 등의 바로 가기를 바탕 화면에 만듭니다."
+
+#. create-desktop-shortcut@anaximeno.nemo_action.in->Comment
+msgid "Create a shortcut of the selected items on the Desktop folder"
+msgstr "바탕 화면 폴더에 선택한 항목의 바로 가기를 만듭니다"

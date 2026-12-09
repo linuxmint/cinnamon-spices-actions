@@ -1,0 +1,65 @@
+# Korean translation for image-compressor@schorschii
+# This file is put in the public domain.
+# schorschii, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: image-compressor@schorschii 1.1\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-07-12 07:36-0400\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. compress-images.py:44 compress-images.py:71
+msgid "Compressing Images"
+msgstr "이미지 압축 중"
+
+#. compress-images.py:90
+msgid "Please Wait..."
+msgstr "잠시 기다려 주세요..."
+
+#. compress-images.py:96
+msgid "Files Processed:"
+msgstr "처리한 파일 수:"
+
+#. compress-images.py:97
+msgid "Original Size:"
+msgstr "원본 파일 크기:"
+
+#. compress-images.py:98
+msgid "Compressed Size:"
+msgstr "압축 후 파일 크기:"
+
+#. compress-images.py:99
+msgid "Saving:"
+msgstr "용량 감소율:"
+
+#. compress-images.py:100
+msgid "Attention: compression reduced image size and quality."
+msgstr "주의: 압축으로 이미지 크기가 줄고 화질이 낮아졌습니다."
+
+#. compress-images.py:101
+msgid "Image Compressing Finished"
+msgstr "이미지 압축 완료"
+
+#. metadata.json->description
+msgid "Quickly compress images for e.g. sending it via email"
+msgstr "이메일 전송 등의 용도로 이미지를 빠르게 압축합니다"
+
+#. metadata.json->name
+#. image-compressor@schorschii.nemo_action.in->Name
+msgid "Compress images"
+msgstr "이미지 압축"
+
+#. image-compressor@schorschii.nemo_action.in->Comment
+msgid ""
+"Compresses the selected images and saves it with suffix '_converted' (e.g. "
+"for sending them via email)"
+msgstr "선택한 이미지를 압축하고 이름 끝에 '_converted'를 붙여 저장합니다(예: 이메일 전송용)."

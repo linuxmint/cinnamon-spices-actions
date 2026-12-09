@@ -1,0 +1,31 @@
+# Korean translation for make-file-executable@RutarAndriy
+# This file is put in the public domain.
+# RutarAndriy, 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: make-file-executable@RutarAndriy 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2025-02-13 13:58+0200\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Makes the file executable if it is unexecutable"
+msgstr "실행 권한이 없는 파일에 실행 권한을 부여합니다"
+
+#. metadata.json->name
+#. make-file-executable@RutarAndriy.nemo_action.in->Name
+msgid "Make file executable"
+msgstr "파일 실행 권한 부여"
+
+#. make-file-executable@RutarAndriy.nemo_action.in->Comment
+msgid "Make file %N executable"
+msgstr "%N 파일에 실행 권한을 부여합니다"

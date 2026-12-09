@@ -1,0 +1,31 @@
+# Korean translation for peazip-add-to-archive@xszabo3
+# This file is put in the public domain.
+# xszabo3, 2024
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: peazip-add-to-archive@xszabo3 1.4\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-08-14 00:46+0200\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+#. peazip-add-to-archive@xszabo3.nemo_action.in->Comment
+msgid "Add files and folders to archive with PeaZip"
+msgstr "PeaZip으로 파일과 폴더를 압축 파일에 추가합니다"
+
+#. metadata.json->name
+msgid "Add to archive action for PeaZip(Flatpak)"
+msgstr "PeaZip(Flatpak)용 '압축 파일에 추가' 작업"
+
+#. peazip-add-to-archive@xszabo3.nemo_action.in->Name
+msgid "Add to archive"
+msgstr "압축 파일에 추가"

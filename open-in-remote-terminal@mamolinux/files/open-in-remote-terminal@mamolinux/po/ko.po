@@ -1,0 +1,37 @@
+# Korean translation for open-in-remote-terminal@mamolinux
+# Copyright (C) 2026
+# This file is distributed under the same license as the open-in-remote-terminal@mamolinux package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: open-in-remote-terminal@mamolinux\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-01-07 16:58+0530\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+#. Comment
+msgid "Open a remote terminal in the active remote folder"
+msgstr "현재 원격 폴더에서 원격 터미널을 엽니다"
+
+#. metadata.json->name
+#. Name
+msgid "Open in Remote Terminal"
+msgstr "원격 터미널에서 열기"
+
+#. metadata.json->username
+#. Name
+msgid "Username"
+msgstr "사용자 이름"
+
+#. metadata.json->title
+#. Name
+msgid "Enter remote username"
+msgstr "원격 호스트의 사용자 이름을 입력하세요"

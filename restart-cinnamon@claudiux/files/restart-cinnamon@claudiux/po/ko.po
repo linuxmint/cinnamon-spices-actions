@@ -1,0 +1,26 @@
+# Korean translation for restart-cinnamon@claudiux
+# Copyright (C) 2026
+# This file is distributed under the same license as the restart-cinnamon@claudiux package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: restart-cinnamon@claudiux\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-12-12 16:15-0500\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Restart Cinnamon with a right-click on the desktop"
+msgstr "바탕 화면에서 마우스 오른쪽 버튼을 클릭하여 Cinnamon을 다시 시작합니다"
+
+#. metadata.json->name
+#. Name
+msgid "Restart Cinnamon"
+msgstr "Cinnamon 다시 시작"

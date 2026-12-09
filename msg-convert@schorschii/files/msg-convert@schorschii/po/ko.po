@@ -1,0 +1,29 @@
+# Korean translation for msg-convert@schorschii
+# This file is put in the public domain.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: msg-convert@schorschii 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/issues\n"
+"POT-Creation-Date: 2024-02-05 15:00-0500\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Convert Outlook .msg files to .eml format for usage with Thunderbird or Evolution"
+msgstr "Thunderbird나 Evolution에서 사용할 수 있도록 Outlook .msg 파일을 .eml 형식으로 변환합니다"
+
+#. metadata.json->name
+#. Comment
+msgid "Convert .msg file to .eml"
+msgstr ".msg 파일을 .eml로 변환"
+
+#. Name
+msgid "Convert to .eml"
+msgstr ".eml로 변환"

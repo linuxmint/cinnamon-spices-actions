@@ -1,0 +1,31 @@
+# Korean translation for make-file-unexecutable@RutarAndriy
+# This file is put in the public domain.
+# RutarAndriy, 2025
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: make-file-unexecutable@RutarAndriy 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2025-02-13 13:59+0200\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+msgid "Makes the file unexecutable if it is executable"
+msgstr "실행 권한이 있는 파일의 실행 권한을 제거합니다"
+
+#. metadata.json->name
+#. make-file-unexecutable@RutarAndriy.nemo_action.in->Name
+msgid "Make file unexecutable"
+msgstr "파일 실행 권한 제거"
+
+#. make-file-unexecutable@RutarAndriy.nemo_action.in->Comment
+msgid "Make file %N unexecutable"
+msgstr "%N 파일의 실행 권한을 제거합니다"

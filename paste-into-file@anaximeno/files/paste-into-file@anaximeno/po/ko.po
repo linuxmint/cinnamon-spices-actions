@@ -1,0 +1,54 @@
+# Korean translation for paste-into-file@anaximeno
+# This file is put in the public domain.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: paste-into-file@anaximeno 1.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-04-26 23:36-0600\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.4.2\n"
+
+#. metadata.json->name
+#. paste-into-file@anaximeno.nemo_action.in->Name
+#: text.py:13
+msgid "Paste into file"
+msgstr "파일에 붙여넣기"
+
+#: text.py:15
+msgid "File name:"
+msgstr "파일 이름:"
+
+#: text.py:17
+msgid "Invalid file name!"
+msgstr "파일 이름이 올바르지 않습니다!"
+
+#: text.py:19
+msgid "No content found in clipboard. Operation cancelled."
+msgstr "클립보드에 내용이 없습니다. 작업을 취소했습니다."
+
+#: text.py:22
+msgid "Paste to the end of the file"
+msgstr "파일 끝에 붙여넣기"
+
+#: text.py:24
+msgid "Replace the content of the file"
+msgstr "파일 내용 덮어쓰기"
+
+#: text.py:26
+#, python-format
+msgid "File '%s' already exists."
+msgstr "'%s' 파일이 이미 있습니다."
+
+#. metadata.json->description
+#. paste-into-file@anaximeno.nemo_action.in->Comment
+msgid "Paste clipboard content into a file."
+msgstr "클립보드 내용을 파일에 붙여 넣습니다."

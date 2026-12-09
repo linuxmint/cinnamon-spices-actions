@@ -1,0 +1,49 @@
+# Korean translation for pdf-cut@ernemir
+# This file is put in the public domain.
+# ernemir, 2023
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pdf-cut@ernemir 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-11-13 12:14-0300\n"
+"PO-Revision-Date: 2026-12-09 00:00+0700\n"
+"Last-Translator: \n"
+"Language-Team: 한국어\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. metadata.json->description
+#. Comment
+msgid "Cut a range of pages from a PDF file"
+msgstr "PDF 파일에서 지정한 범위의 페이지를 추출합니다"
+
+#. metadata.json->name
+#. Name
+#. pdf-cut.sh:8
+msgid "PDF Cut"
+msgstr "PDF 페이지 추출"
+
+#. pdf-cut.sh:10
+msgid "Enter page range"
+msgstr "페이지 범위를 입력하세요"
+
+#. pdf-cut.sh:12
+msgid "From:"
+msgstr "시작 페이지:"
+
+#. pdf-cut.sh:14
+msgid "To:"
+msgstr "끝 페이지:"
+
+#. pdf-cut.sh:16
+msgid "Invalid range"
+msgstr "페이지 범위가 올바르지 않습니다"
+
+#. pdf-cut.sh:18
+msgid "You must enter numbers"
+msgstr "숫자를 입력하세요"
