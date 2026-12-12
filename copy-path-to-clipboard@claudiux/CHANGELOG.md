@@ -1,3 +1,6 @@
+### 1.3.0
+* Changes name to Copy Path to Clipboard.
+
 ### 1.2.0
 * Changes from @Sceluswe.
 * Fixes [#808](https://github.com/linuxmint/cinnamon-spices-actions/issues/808)
