@@ -1,5 +1,5 @@
 [Nemo Action]
-_Name=Copy path to clipboard
+_Name=Copy Path to Clipboard
 _Comment=Copy the full path of the selected item to the clipboard
 Exec=/usr/bin/env bash -c '$HOME/.local/share/nemo/actions/copy-path-to-clipboard@claudiux/copy-pah.sh %F %U'
 Selection=notnone
