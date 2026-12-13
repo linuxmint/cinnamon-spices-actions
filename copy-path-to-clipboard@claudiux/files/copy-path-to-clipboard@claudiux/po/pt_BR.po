@@ -6,8 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: copy-path-to-clipboard@claudiux 1.0.0\n"
-"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/issues\n"
-"POT-Creation-Date: 2025-02-17 16:56-0500\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-13 17:34+0100\n"
 "PO-Revision-Date: \n"
 "Last-Translator: h3nr1ke\n"
 "Language-Team: Brazilian Portuguese\n"
@@ -29,7 +30,8 @@ msgid "Copy Path To Clipboard"
 msgstr "Copiar caminho para a área de transferência"
 
 #. copy-path-to-clipboard@claudiux.nemo_action.in->Name
-msgid "Copy path to clipboard"
+#, fuzzy
+msgid "Copy Path to Clipboard"
 msgstr "Copiar caminho para a área de transferência"
 
 #. copy-path-to-clipboard@claudiux.nemo_action.in->Comment
