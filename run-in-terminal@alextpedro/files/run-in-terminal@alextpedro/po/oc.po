@@ -1,0 +1,35 @@
+# Occitan translation.
+# This file is put in the public domain.
+# Quentin PAGÈS, 2026
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: run-in-terminal@alextpedro 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-05-04 20:27+0200\n"
+"PO-Revision-Date: 2026-12-12 19:39+0100\n"
+"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"Language-Team: \n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#. metadata.json->description
+msgid "Open file in terminal"
+msgstr "Dobrir lo fichièr dins un terminal"
+
+#. metadata.json->name
+msgid "Open in Terminal"
+msgstr "Dobrir dins un terminal"
+
+#. run-in-terminal@alextpedro.nemo_action.in->Name
+msgid "Run in Terminal"
+msgstr "Execucion dins un terminal"
+
+#. run-in-terminal@alextpedro.nemo_action.in->Comment
+msgid "Run a file in the Terminal"
+msgstr "Executar un fichièr dins lo terminal"

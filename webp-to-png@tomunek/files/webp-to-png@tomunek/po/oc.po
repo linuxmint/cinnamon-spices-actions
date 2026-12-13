@@ -1,0 +1,35 @@
+# Translation in Occitan.
+# This file is put in the public domain.
+# Quentin PAGÈS, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: webp-to-png@tomunek 1.1\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2024-07-14 19:42+0200\n"
+"PO-Revision-Date: 2026-12-13 12:41+0100\n"
+"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"Language-Team: \n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#. metadata.json->description
+msgid "Convert WEBP / WEBM file to PNG / MP4"
+msgstr "Convertir un fichièr WEBP / WEBM en PNG / MP4"
+
+#. metadata.json->name
+msgid "Convert WEBP / WEBM"
+msgstr "Convertir WEBP / WEBM"
+
+#. webp-to-png@tomunek.nemo_action.in->Name
+msgid "Convert to PNG / MP4"
+msgstr "Convertir en PNG / MP4"
+
+#. webp-to-png@tomunek.nemo_action.in->Comment
+msgid "Convert selected file to PNG / MP4"
+msgstr "Convertir lo fichièr seleccionat en PNG / MP4"
