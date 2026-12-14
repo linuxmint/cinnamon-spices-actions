@@ -8,14 +8,14 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
 "issues\n"
 "POT-Creation-Date: 2026-12-13 17:34+0100\n"
-"PO-Revision-Date: 2024-08-13 12:30-0400\n"
+"PO-Revision-Date: 2026-12-14 11:28-0300\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.10\n"
 
 #. metadata.json->description
 msgid ""
@@ -27,10 +27,9 @@ msgstr ""
 
 #. metadata.json->name
 msgid "Copy Path To Clipboard"
-msgstr "Copiar ruta al portapapeles"
+msgstr "Copiar ruta al Portapapeles"
 
 #. copy-path-to-clipboard@claudiux.nemo_action.in->Name
-#, fuzzy
 msgid "Copy Path to Clipboard"
 msgstr "Copiar ruta al portapapeles"
 
