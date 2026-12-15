@@ -31,7 +31,6 @@ msgid "Copy Path To Clipboard"
 msgstr "Copiar lo camin dins lo quichapapièrs"
 
 #. copy-path-to-clipboard@claudiux.nemo_action.in->Name
-#, fuzzy
 msgid "Copy Path to Clipboard"
 msgstr "Copiar lo camin dins lo quichapapièrs"
 
