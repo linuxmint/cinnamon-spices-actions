@@ -16,3 +16,4 @@ DEPENDENCIES
 The following programs must be installed and available:
 
 * `python3`, `python3-urllib3`, `ghostscript` for PDF processing
+* `xenity`, `zenity`, or `yad` for progress dialog
