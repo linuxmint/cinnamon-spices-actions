@@ -14,4 +14,4 @@ DEPENDENCIES
 The following programs must be installed and available:
 
 * `ocrmypdf` for PDF processing
-* `xenity` for progress dialog
+* `xenity` or `zenity` for progress dialog
