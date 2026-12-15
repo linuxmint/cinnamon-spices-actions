@@ -18,4 +18,4 @@ The following programs must be installed and available:
 
 * `gettext` for translations in the action's script
 * `kdeconnect-cli` to provide the CLI for KDE Connect
-* `xenity` to display dialogs
+* `xenity`, `zenity`, or `yad` to display dialogs
