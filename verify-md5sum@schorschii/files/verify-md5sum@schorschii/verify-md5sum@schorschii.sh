@@ -19,19 +19,25 @@ SUCCESS="$(/usr/bin/gettext "$_SUCCESS")"
 FAILURE="$(/usr/bin/gettext "$_FAILURE")"
 REMOTE="$(/usr/bin/gettext "$_REMOTE")"
 LOCAL="$(/usr/bin/gettext "$_LOCAL")"
+APP=$(/usr/bin/which xenity || /usr/bin/which zenity || /usr/bin/which yad)
 
-input_hash=$(/usr/bin/xenity --entry --title="${TITLE}" --text="${PROMPT}" --width=520 | /usr/bin/tr -d '[:space:]')
+if [[ -z "${APP}" ]]; then
+  /usr/bin/echo "Need one of xenity, zenity, or yad to be installed" >&2
+  exit 1
+fi
+
+input_hash=$("${APP}" --entry --title="${TITLE}" --text="${PROMPT}" --width=520 | /usr/bin/tr -d '[:space:]')
 
 [[ -z $input_hash ]] && exit 1
 
-[[ ${#input_hash} -ne 32 ]] && /usr/bin/xenity --error --text "${INVALID_HASH}" && exit 1
+[[ ${#input_hash} -ne 32 ]] && "${APP}" --error --text "${INVALID_HASH}" && exit 1
 
 (
   HASH=$(/usr/bin/md5sum "${FILENAME}" | /usr/bin/cut -f1 -d' ')
   exec 1>&-
   if [[ "${input_hash}" == "${HASH}" ]]; then
-    /usr/bin/xenity --info --title="${TITLE}" --text="${SUCCESS}:\n\n${HASH}" --no-wrap
+    "${APP}" --info --title="${TITLE}" --text="${SUCCESS}:\n\n${HASH}" --no-wrap
   else
-    /usr/bin/xenity --error --title="${TITLE}" --text="${FAILURE}.\n\n${REMOTE}:\n${input_hash}\n\n${LOCAL}:\n${HASH}" --no-wrap
+    "${APP}" --error --title="${TITLE}" --text="${FAILURE}.\n\n${REMOTE}:\n${input_hash}\n\n${LOCAL}:\n${HASH}" --no-wrap
   fi
-) | /usr/bin/xenity --progress --title="${BUSY} ${FILENAME}..." --auto-close --no-cancel --pulsate
+) | "${APP}" --progress --title="${BUSY} ${FILENAME}..." --auto-close --no-cancel --pulsate
