@@ -1,0 +1,11 @@
+{
+    "description": "Find and remove identical duplicate files in a directory using a multi-pass SHA-256 GTK 3 interface.",
+    "uuid": "find-duplicate-files@remixedcat",
+    "name": "Find Duplicate Files",
+    "author": "remixedcat",
+    "version": "1.0",
+    "dependencies": [
+        "python3",
+        "python3-gi"
+    ]
+}

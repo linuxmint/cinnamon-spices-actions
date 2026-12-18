@@ -1,0 +1,9 @@
+[Nemo Action]
+_Name=Find Large Files...
+_Comment=Search for files larger than a specified size in %F
+Exec=<find-large-files@remixedcat/find-large-files.py "%F">
+Icon-Name=edit-find-symbolic
+Selection=s
+Extensions=dir;
+EscapeSpaces=false
+Dependencies=python3;

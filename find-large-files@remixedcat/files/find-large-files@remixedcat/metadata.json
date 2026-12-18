@@ -1,0 +1,7 @@
+{
+    "description": "Search for files larger than a specified size in a directory with a GTK 3 interface.",
+    "uuid": "find-large-files@remixedcat",
+    "name": "Find Large Files",
+    "author": "remixedcat",
+    "version": "1.0"
+}

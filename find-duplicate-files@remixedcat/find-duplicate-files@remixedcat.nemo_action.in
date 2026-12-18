@@ -1,0 +1,9 @@
+[Nemo Action]
+_Name=Find Duplicate Files...
+_Comment=Find identical duplicate files in %F
+Exec=<find-duplicate-files@remixedcat/find-duplicate-files.py "%F">
+Icon-Name=edit-copy-symbolic
+Selection=s
+Extensions=dir;
+EscapeSpaces=false
+Dependencies=python3;
