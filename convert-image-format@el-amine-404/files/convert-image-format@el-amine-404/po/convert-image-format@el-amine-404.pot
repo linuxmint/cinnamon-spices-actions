@@ -5,10 +5,10 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: convert-image-format@el-amine-404 0.2.1\n"
+"Project-Id-Version: convert-image-format@el-amine-404 0.3.0\n"
 "Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
 "issues\n"
-"POT-Creation-Date: 2026-11-17 16:19+0000\n"
+"POT-Creation-Date: 2026-12-05 20:39+0000\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -17,172 +17,256 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#. metadata.json->description
-#. metadata.json->name
+#. lib/strings.sh:4
 msgid "Convert Image Format"
 msgstr ""
 
-#. convert-image-format.sh:20
+#. lib/strings.sh:5
+msgid "Showing windows needs xenity or zenity."
+msgstr ""
+
+#. lib/strings.sh:6
+msgid "Install xenity now? You will be asked for your password."
+msgstr ""
+
+#. lib/strings.sh:8
 msgid "Convert Image(s) Format"
 msgstr ""
 
-#. convert-image-format.sh:21
+#. lib/strings.sh:9
 msgid "Choose the format to convert the image(s) to:"
 msgstr ""
 
-#. convert-image-format.sh:22
+#. lib/strings.sh:10
 msgid "Select"
 msgstr ""
 
-#. convert-image-format.sh:23
+#. lib/strings.sh:11
 msgid "Format"
 msgstr ""
 
-#. convert-image-format.sh:24
+#. lib/strings.sh:12
 msgid "Description"
 msgstr ""
 
-#. convert-image-format.sh:27
+#. lib/strings.sh:13
+msgid "Note"
+msgstr ""
+
+#. lib/strings.sh:14
+msgid "Needs %s"
+msgstr ""
+
+#. lib/strings.sh:15
+msgid "Not available"
+msgstr ""
+
+#. lib/strings.sh:17
 msgid ""
 "You have selected multiple images and chosen GIF as the format.\\n\\nDo you "
 "want to merge them into a single animated GIF?"
 msgstr ""
 
-#. convert-image-format.sh:28
+#. lib/strings.sh:18
 msgid "Save GIF As"
 msgstr ""
 
-#. convert-image-format.sh:31
+#. lib/strings.sh:20
 msgid "Advanced VTracer Options"
 msgstr ""
 
-#. convert-image-format.sh:32
+#. lib/strings.sh:21
 msgid "Configure how the bitmap is traced into vectors"
 msgstr ""
 
-#. convert-image-format.sh:33
-msgid "Mode"
-msgstr ""
-
-#. convert-image-format.sh:34
+#. lib/strings.sh:22
 msgid "Color Mode"
 msgstr ""
 
-#. convert-image-format.sh:35
+#. lib/strings.sh:23
 msgid "Clustering"
 msgstr ""
 
-#. convert-image-format.sh:36
+#. lib/strings.sh:24
 msgid "Filter Speckle (Cleaner) [0-128]"
 msgstr ""
 
-#. convert-image-format.sh:37
+#. lib/strings.sh:25
 msgid "Color Precision (More accurate)"
 msgstr ""
 
-#. convert-image-format.sh:38
+#. lib/strings.sh:26
 msgid "Gradient Step (Less layers) [0-128]"
 msgstr ""
 
-#. convert-image-format.sh:39
+#. lib/strings.sh:27
 msgid "Curve fitting"
 msgstr ""
 
-#. convert-image-format.sh:40
+#. lib/strings.sh:28
 msgid "Corner Threshold (Smoother) [0-180]"
 msgstr ""
 
-#. convert-image-format.sh:41
+#. lib/strings.sh:29
 msgid "Segment Length (More coarse) [3.5-10]"
 msgstr ""
 
-#. convert-image-format.sh:42
+#. lib/strings.sh:30
 msgid "Splice Threshold (Less accurate) (0-180)"
 msgstr ""
 
-#. convert-image-format.sh:43
+#. lib/strings.sh:31
 msgid "Preset"
 msgstr ""
 
-#. convert-image-format.sh:46
+#. lib/strings.sh:33
 msgid "Converting Images"
 msgstr ""
 
-#. convert-image-format.sh:47
+#. lib/strings.sh:34
 msgid "Processing..."
 msgstr ""
 
-#. convert-image-format.sh:49
+#. lib/strings.sh:35
 msgid "Converting: %s"
 msgstr ""
 
-#. convert-image-format.sh:51
+#. lib/strings.sh:36
 msgid "Extracting PDF: %s"
 msgstr ""
 
-#. convert-image-format.sh:54
+#. lib/strings.sh:38
 msgid "PDF to Image Conversion"
 msgstr ""
 
-#. convert-image-format.sh:55
+#. lib/strings.sh:39
 msgid ""
 "Enter the required details for conversion.\\n\\nNote: Leaving fields empty "
 "will apply default values."
 msgstr ""
 
-#. convert-image-format.sh:56
+#. lib/strings.sh:40
 msgid "Format (default: png)"
 msgstr ""
 
-#. convert-image-format.sh:58
+#. lib/strings.sh:41
 msgid "Resolution / DPI (default: 300)"
 msgstr ""
 
-#. convert-image-format.sh:59
+#. lib/strings.sh:42
 msgid "First Page (default: 1)"
 msgstr ""
 
-#. convert-image-format.sh:60
+#. lib/strings.sh:43
 msgid "Last Page (default: last page of document)"
 msgstr ""
 
-#. convert-image-format.sh:61
+#. lib/strings.sh:44
 msgid ""
 "You have selected multiple images and chosen PDF as the format.\\n\\nDo you "
-"want to merge them into a single PDF document?\\n(Click 'No' to convert them "
-"to separate PDF files)"
+"want to merge them into a single PDF document?"
 msgstr ""
 
-#. convert-image-format.sh:62
+#. lib/strings.sh:45
 msgid "Save Merged PDF As"
 msgstr ""
 
-#. convert-image-format.sh:63
+#. lib/strings.sh:46
 msgid "Merge into single PDF"
 msgstr ""
 
-#. convert-image-format.sh:64
+#. lib/strings.sh:47
 msgid "Keep separate PDFs"
 msgstr ""
 
-#. convert-image-format.sh:67
+#. lib/strings.sh:49
 msgid "Conversion Errors"
 msgstr ""
 
-#. convert-image-format.sh:68
+#. lib/strings.sh:50
 msgid "The following files were skipped (unsupported format):"
 msgstr ""
 
-#. convert-image-format.sh:69
-msgid "Missing dependency:"
-msgstr ""
-
-#. convert-image-format.sh:70
-msgid "The program 'xenity' is required."
-msgstr ""
-
-#. convert-image-format.sh:72
+#. lib/strings.sh:51
 msgid "Missing tool '%s'. Required for: %s"
+msgstr ""
+
+#. lib/strings.sh:52
+msgid "Install with: %s"
+msgstr ""
+
+#. lib/strings.sh:53
+msgid "Install with your package manager: %s"
+msgstr ""
+
+#. lib/strings.sh:54
+msgid "No installed tool can write %s files."
+msgstr ""
+
+#. lib/strings.sh:55
+msgid "Stopped after %s seconds without finishing."
+msgstr ""
+
+#. lib/strings.sh:56
+msgid "The result is not a valid %s file."
+msgstr ""
+
+#. lib/strings.sh:57
+msgid "Format must be png, jpg or tiff."
+msgstr ""
+
+#. lib/strings.sh:58
+msgid "Resolution must be a whole number from 1 to 2400."
+msgstr ""
+
+#. lib/strings.sh:59
+msgid ""
+"Pages must be whole numbers, and the first page cannot be after the last "
+"page."
+msgstr ""
+
+#. lib/strings.sh:60
+msgid "The document has only %s pages."
+msgstr ""
+
+#. lib/strings.sh:61
+msgid "Full log: %s"
+msgstr ""
+
+#. lib/strings.sh:63
+msgid "Install Packages"
+msgstr ""
+
+#. lib/strings.sh:64
+msgid "Converting to %s needs these packages:"
+msgstr ""
+
+#. lib/strings.sh:65
+msgid "Reading %s files needs these packages:"
+msgstr ""
+
+#. lib/strings.sh:66
+msgid "Merging images needs these packages:"
+msgstr ""
+
+#. lib/strings.sh:67
+msgid "Install them now? You will be asked for your password."
+msgstr ""
+
+#. lib/strings.sh:68
+msgid "Install"
+msgstr ""
+
+#. lib/strings.sh:69
+msgid "Not now"
+msgstr ""
+
+#. lib/strings.sh:70
+msgid "Installing %s"
+msgstr ""
+
+#. lib/strings.sh:71
+msgid "The packages could not be installed."
 msgstr ""
 
 #. convert-image-format@el-amine-404.nemo_action.in->Name
