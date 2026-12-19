@@ -1,0 +1,10 @@
+[Nemo Action]
+_Name=Edit as sudo with Xed
+_Comment=Safely edit a text file with Xed and sudo privileges
+Exec=<sudoedit@snoopy81m/sudoedit.sh "%F">
+Icon-Name=<sudoedit@snoopy81m/icon.png>
+Selection=single
+Extensions=any
+Dependencies=bash;xed;
+Conditions=exec <sudoedit@snoopy81m/check.sh "%F">
+
