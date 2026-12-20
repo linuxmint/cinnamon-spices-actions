@@ -1,0 +1,8 @@
+[Nemo Action]
+_Name=Create a website shortcut
+_Comment=Create a shortcut to a website in this folder
+Exec=<web-shortcut@rerem8433/web-shortcut.sh %P>
+Icon-Name=web-browser
+Selection=none
+Extensions=any;
+Dependencies=zenity;xdg-open;iconv;
