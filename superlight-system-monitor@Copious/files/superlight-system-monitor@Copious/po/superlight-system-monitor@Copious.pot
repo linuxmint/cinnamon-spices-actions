@@ -1,0 +1,30 @@
+# SUPERLIGHT SYSTEM MONITOR
+# This file is put in the public domain.
+# Copious, 2023
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: superlight-system-monitor@Copious 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-20 08:21+0530\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. metadata.json->description
+msgid "Open Superlight System Monitor from desktop right-click context menu"
+msgstr ""
+
+#. metadata.json->name
+msgid "Superlight system monitor"
+msgstr ""
+
+#. superlight-system-monitor@Copious.nemo_action.in->Name
+msgid "superlight System Monitor"
+msgstr ""
