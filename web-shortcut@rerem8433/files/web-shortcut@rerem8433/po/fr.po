@@ -1,0 +1,79 @@
+# CREATE A WEBSITE SHORTCUT
+# Copyright (C) 2026 THE web-shortcut@rerem8433'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the web-shortcut@rerem8433 package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: web-shortcut@rerem8433 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/issues\n"
+"POT-Creation-Date: 2026-12-20 11:23+0100\n"
+"PO-Revision-Date: 2026-12-20 11:23+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. web-shortcut.sh:14
+msgid "Website shortcut"
+msgstr "Raccourci vers un site"
+
+#. web-shortcut.sh:23
+msgid "Unable to determine the destination folder."
+msgstr "Impossible de déterminer le dossier de destination."
+
+#. web-shortcut.sh:28
+msgid "This folder is not writable."
+msgstr "Ce dossier n'est pas accessible en écriture."
+
+#. web-shortcut.sh:35
+msgid "Website address:"
+msgstr "Adresse du site :"
+
+#. web-shortcut.sh:47
+msgid "Invalid web address."
+msgstr "Adresse web invalide."
+
+#. web-shortcut.sh:54
+msgid "Shortcut name:"
+msgstr "Nom du raccourci :"
+
+#. web-shortcut.sh:60
+msgid "The name contains forbidden characters."
+msgstr "Le nom contient des caractères interdits."
+
+#. web-shortcut.sh:77
+msgid "This shortcut already exists.\\nDo you want to replace it?"
+msgstr "Ce raccourci existe déjà.\\nVoulez-vous le remplacer ?"
+
+#. web-shortcut.sh:78
+msgid "Replace"
+msgstr "Remplacer"
+
+#. web-shortcut.sh:79
+msgid "Cancel"
+msgstr "Annuler"
+
+#. web-shortcut.sh:107 web-shortcut.sh:127
+msgid "Unable to create the shortcut."
+msgstr "Impossible de créer le raccourci."
+
+#. web-shortcut.sh:136
+msgid "Shortcut created in:\\n%s"
+msgstr "Raccourci créé dans :\\n%s"
+
+#. web-shortcut@rerem8433.nemo_action.in->Name
+#. metadata.json->name
+msgid "Create a website shortcut"
+msgstr "Créer un raccourci vers un site"
+
+#. web-shortcut@rerem8433.nemo_action.in->Comment
+msgid "Create a shortcut to a website in this folder"
+msgstr "Créer un raccourci vers un site web dans ce dossier"
+
+#. metadata.json->description
+msgid "Right-click an empty area in a folder or on the desktop to create a shortcut that opens a website in your default browser."
+msgstr "Clic droit sur une zone vide d'un dossier ou du bureau pour créer un raccourci qui ouvre un site web dans votre navigateur par défaut."

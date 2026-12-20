@@ -1,0 +1,80 @@
+# CREATE A WEBSITE SHORTCUT
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the web-shortcut@rerem8433 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: web-shortcut@rerem8433 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-20 11:23+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. web-shortcut.sh:14
+msgid "Website shortcut"
+msgstr ""
+
+#. web-shortcut.sh:23
+msgid "Unable to determine the destination folder."
+msgstr ""
+
+#. web-shortcut.sh:28
+msgid "This folder is not writable."
+msgstr ""
+
+#. web-shortcut.sh:35
+msgid "Website address:"
+msgstr ""
+
+#. web-shortcut.sh:47
+msgid "Invalid web address."
+msgstr ""
+
+#. web-shortcut.sh:54
+msgid "Shortcut name:"
+msgstr ""
+
+#. web-shortcut.sh:60
+msgid "The name contains forbidden characters."
+msgstr ""
+
+#. web-shortcut.sh:77
+msgid "This shortcut already exists.\\nDo you want to replace it?"
+msgstr ""
+
+#. web-shortcut.sh:78
+msgid "Replace"
+msgstr ""
+
+#. web-shortcut.sh:79
+msgid "Cancel"
+msgstr ""
+
+#. web-shortcut.sh:107 web-shortcut.sh:127
+msgid "Unable to create the shortcut."
+msgstr ""
+
+#. web-shortcut.sh:136
+msgid "Shortcut created in:\\n%s"
+msgstr ""
+
+#. web-shortcut@rerem8433.nemo_action.in->Name
+#. metadata.json->name
+msgid "Create a website shortcut"
+msgstr ""
+
+#. web-shortcut@rerem8433.nemo_action.in->Comment
+msgid "Create a shortcut to a website in this folder"
+msgstr ""
+
+#. metadata.json->description
+msgid "Right-click an empty area in a folder or on the desktop to create a shortcut that opens a website in your default browser."
+msgstr ""
