@@ -1,5 +1,5 @@
 [Nemo Action]
-_Name=System Monitor
+_Name=Superlight System Monitor
 Exec=superlight
 Icon-Name=superlight
 Selection=None
