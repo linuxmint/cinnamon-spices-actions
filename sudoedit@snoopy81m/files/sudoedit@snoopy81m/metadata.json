@@ -1,0 +1,7 @@
+{
+    "description": "Safely edit a text file with Xed and sudo privileges",
+    "uuid": "sudoedit@snoopy81m",
+    "name": "SudoEdit",
+    "author": "snoopy81m",
+    "version": "1.0.0"
+}
