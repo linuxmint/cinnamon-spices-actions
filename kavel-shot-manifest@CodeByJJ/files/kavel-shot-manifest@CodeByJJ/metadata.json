@@ -1,0 +1,7 @@
+{
+  "description": "Export a local .kavel-shot.json AI video shot specification manifest alongside selected media files",
+  "uuid": "kavel-shot-manifest@CodeByJJ",
+  "name": "Kavel Shot Manifest",
+  "author": "CodeByJJ",
+  "version": "1.0.0"
+}
