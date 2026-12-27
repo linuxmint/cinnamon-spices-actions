@@ -1,0 +1,10 @@
+[Nemo Action]
+Active=true
+_Name=Export Kavel Shot Manifest (JSON)
+_Comment=Write a local .kavel-shot.json AI video shot manifest alongside %F
+Exec=<kavel-shot-manifest@CodeByJJ/kavel_shot_manifest.py %F>
+Icon-Name=video-x-generic
+Selection=notnone
+Extensions=mp4;mov;webm;mkv;png;jpg;jpeg;webp;
+Quote=double
+Dependencies=python3;
