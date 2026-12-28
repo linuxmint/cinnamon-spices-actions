@@ -1,5 +1,12 @@
 #!/bin/bash
 
+APP=$(/usr/bin/which xenity || /usr/bin/which zenity)
+
+if [[ -z "${APP}" ]]; then
+  /usr/bin/echo "Need xenity or zenity to be installed" >&2
+  exit 1
+fi
+
 (
   OUTPUT=""
   COUNTER=0
@@ -21,5 +28,5 @@
     OUTPUT="$OUTPUT$RUN"$'\n\n'
     COUNTER=$[$COUNTER + 1]
   done
-  /usr/bin/xenity --title="PDF OCR" --text-info --no-wrap --font=Monospace <<< $OUTPUT
-) | /usr/bin/xenity --title="PDF OCR" --text="..." --progress --auto-close --no-cancel --percentage=0
+  "${APP}" --title="PDF OCR" --text-info --no-wrap --font=Monospace <<< $OUTPUT
+) | "${APP}" --title="PDF OCR" --text="..." --progress --auto-close --no-cancel --percentage=0

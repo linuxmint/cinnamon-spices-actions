@@ -14,4 +14,4 @@ DEPENDENCIES
 The following packages must be installed:
 
 * `ffmpeg` for audio conversion
-* `xenity` to display the dialog with the result
+* `xenity`, `zenity`, or `yad` to display the dialog with the result

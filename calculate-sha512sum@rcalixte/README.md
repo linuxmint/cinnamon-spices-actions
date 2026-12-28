@@ -20,4 +20,4 @@ The following programs must be installed and available:
 
 * `gettext` for translations in the action's script
 * `sha512sum` to calculate the hash of file
-* `xenity` to display the dialog with the result
+* `xenity`, `zenity`, or `yad` to display the dialog with the result
