@@ -1,0 +1,51 @@
+# PRETTY WALLPAPER
+# This file is put in the public domain.
+# count1k, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pretty-wallpaper@count1k 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-29 17:00+0100\n"
+"PO-Revision-Date: 2026-12-29 17:30+0100\n"
+"Last-Translator: count1k\n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. pretty-wallpaper.py:28
+msgid "Could not create the wallpaper"
+msgstr "Não foi possível criar o plano de fundo"
+
+#. pretty-wallpaper.py:37
+msgid "Please install these packages:"
+msgstr "Instale estes pacotes:"
+
+#. metadata.json->name
+msgid "Pretty Wallpaper"
+msgstr "Plano de fundo bonito"
+
+#. metadata.json->description
+msgid ""
+"Fit an image to the main screen on a blurred background with a drop shadow, "
+"and set it as wallpaper. The image is saved in the folder Wallpaper or "
+"Wallpapers inside your pictures folder. If neither exists, Wallpaper is "
+"created."
+msgstr ""
+"Ajustar uma imagem à tela principal, sobre um fundo desfocado e com sombra, "
+"e defini-la como plano de fundo. A imagem é salva na pasta Wallpaper ou "
+"Wallpapers dentro da sua pasta de imagens. Se nenhuma delas existir, "
+"Wallpaper será criada."
+
+#. pretty-wallpaper@count1k.nemo_action.in->Name
+msgid "Set as pretty wallpaper"
+msgstr "Definir como plano de fundo bonito"
+
+#. pretty-wallpaper@count1k.nemo_action.in->Comment
+msgid ""
+"Fit the image to the main screen, on a blurred background with a drop shadow"
+msgstr ""
+"Ajustar a imagem à tela principal, sobre um fundo desfocado e com sombra"

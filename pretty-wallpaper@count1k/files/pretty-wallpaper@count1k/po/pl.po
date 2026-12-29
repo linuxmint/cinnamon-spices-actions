@@ -1,0 +1,50 @@
+# PRETTY WALLPAPER
+# This file is put in the public domain.
+# count1k, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pretty-wallpaper@count1k 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-29 17:00+0100\n"
+"PO-Revision-Date: 2026-12-29 17:30+0100\n"
+"Last-Translator: count1k\n"
+"Language-Team: \n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. pretty-wallpaper.py:28
+msgid "Could not create the wallpaper"
+msgstr "Nie udało się utworzyć tła pulpitu"
+
+#. pretty-wallpaper.py:37
+msgid "Please install these packages:"
+msgstr "Zainstaluj te pakiety:"
+
+#. metadata.json->name
+msgid "Pretty Wallpaper"
+msgstr "Ładne tło pulpitu"
+
+#. metadata.json->description
+msgid ""
+"Fit an image to the main screen on a blurred background with a drop shadow, "
+"and set it as wallpaper. The image is saved in the folder Wallpaper or "
+"Wallpapers inside your pictures folder. If neither exists, Wallpaper is "
+"created."
+msgstr ""
+"Dopasuj obraz do głównego ekranu, na rozmytym tle i z cieniem, i ustaw go "
+"jako tło pulpitu. Obraz jest zapisywany w folderze Wallpaper lub Wallpapers "
+"w Twoim folderze z obrazami. Jeśli żaden z nich nie istnieje, tworzony jest "
+"folder Wallpaper."
+
+#. pretty-wallpaper@count1k.nemo_action.in->Name
+msgid "Set as pretty wallpaper"
+msgstr "Ustaw jako ładne tło pulpitu"
+
+#. pretty-wallpaper@count1k.nemo_action.in->Comment
+msgid ""
+"Fit the image to the main screen, on a blurred background with a drop shadow"
+msgstr "Dopasuj obraz do głównego ekranu, na rozmytym tle i z cieniem"

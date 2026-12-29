@@ -1,0 +1,7 @@
+{
+    "uuid": "pretty-wallpaper@count1k",
+    "name": "Pretty Wallpaper",
+    "description": "Fit an image to the main screen on a blurred background with a drop shadow, and set it as wallpaper. The image is saved in the folder Wallpaper or Wallpapers inside your pictures folder. If neither exists, Wallpaper is created.",
+    "author": "count1k",
+    "version": "1.0"
+}

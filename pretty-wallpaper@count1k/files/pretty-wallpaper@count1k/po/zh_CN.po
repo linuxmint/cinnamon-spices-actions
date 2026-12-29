@@ -1,0 +1,48 @@
+# PRETTY WALLPAPER
+# This file is put in the public domain.
+# count1k, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pretty-wallpaper@count1k 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-29 17:00+0100\n"
+"PO-Revision-Date: 2026-12-29 17:30+0100\n"
+"Last-Translator: count1k\n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. pretty-wallpaper.py:28
+msgid "Could not create the wallpaper"
+msgstr "无法创建壁纸"
+
+#. pretty-wallpaper.py:37
+msgid "Please install these packages:"
+msgstr "请安装以下软件包："
+
+#. metadata.json->name
+msgid "Pretty Wallpaper"
+msgstr "精美壁纸"
+
+#. metadata.json->description
+msgid ""
+"Fit an image to the main screen on a blurred background with a drop shadow, "
+"and set it as wallpaper. The image is saved in the folder Wallpaper or "
+"Wallpapers inside your pictures folder. If neither exists, Wallpaper is "
+"created."
+msgstr ""
+"使图片适应主屏幕，添加模糊背景和阴影，并将其设置为壁纸。图片会保存到图片文件"
+"夹中的 Wallpaper 或 Wallpapers 文件夹。如果两者都不存在，则会创建 Wallpaper。"
+
+#. pretty-wallpaper@count1k.nemo_action.in->Name
+msgid "Set as pretty wallpaper"
+msgstr "设置为精美壁纸"
+
+#. pretty-wallpaper@count1k.nemo_action.in->Comment
+msgid ""
+"Fit the image to the main screen, on a blurred background with a drop shadow"
+msgstr "使图片适应主屏幕，并添加模糊背景和阴影"

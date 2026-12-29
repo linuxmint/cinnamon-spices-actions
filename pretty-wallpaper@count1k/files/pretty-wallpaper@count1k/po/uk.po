@@ -1,0 +1,50 @@
+# PRETTY WALLPAPER
+# This file is put in the public domain.
+# count1k, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: pretty-wallpaper@count1k 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2026-12-29 17:00+0100\n"
+"PO-Revision-Date: 2026-12-29 17:30+0100\n"
+"Last-Translator: count1k\n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. pretty-wallpaper.py:28
+msgid "Could not create the wallpaper"
+msgstr "Не вдалося створити тло стільниці"
+
+#. pretty-wallpaper.py:37
+msgid "Please install these packages:"
+msgstr "Встановіть ці пакунки:"
+
+#. metadata.json->name
+msgid "Pretty Wallpaper"
+msgstr "Гарне тло"
+
+#. metadata.json->description
+msgid ""
+"Fit an image to the main screen on a blurred background with a drop shadow, "
+"and set it as wallpaper. The image is saved in the folder Wallpaper or "
+"Wallpapers inside your pictures folder. If neither exists, Wallpaper is "
+"created."
+msgstr ""
+"Вписати зображення в основний екран, на розмитому тлі та з тінню, і "
+"встановити його як тло стільниці. Зображення зберігається в теці Wallpaper "
+"або Wallpapers у вашій теці зображень. Якщо жодної з них немає, створюється "
+"тека Wallpaper."
+
+#. pretty-wallpaper@count1k.nemo_action.in->Name
+msgid "Set as pretty wallpaper"
+msgstr "Встановити як гарне тло"
+
+#. pretty-wallpaper@count1k.nemo_action.in->Comment
+msgid ""
+"Fit the image to the main screen, on a blurred background with a drop shadow"
+msgstr "Вписати зображення в основний екран, на розмитому тлі та з тінню"

@@ -1,0 +1,9 @@
+[Nemo Action]
+_Name=Set as pretty wallpaper
+_Comment=Fit the image to the main screen, on a blurred background with a drop shadow
+Exec=<pretty-wallpaper@count1k/pretty-wallpaper.py %F>
+Icon-Name=preferences-desktop-wallpaper
+Selection=s
+Mimetypes=image/*;
+Dependencies=python3;xrandr;gsettings;
+Conditions=dbus org.Cinnamon;
