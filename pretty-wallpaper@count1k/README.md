@@ -20,13 +20,15 @@ An existing `Wallpaper` or `Wallpapers` folder is used no matter how it is capit
 
 If the Cinnamon background slideshow is running, it is turned off. Otherwise it would replace the new wallpaper.
 
+Images with more than about 179 megapixels are not supported.
+
 DEPENDENCIES
 ------------
 
 The following packages must be installed:
 
 * `python3-pil` and `python3-numpy` for image processing
-* `python3-gi` for formats such as SVG and HEIC
+* `python3-gi` for formats such as SVG and HEIC, together with `librsvg2-common` (SVG) and `heif-gdk-pixbuf` (HEIC)
 * `x11-xserver-utils` for `xrandr`, to get the size of the main screen
 * `xdg-user-dirs` to find the pictures folder
 * `libnotify-bin` to show error messages

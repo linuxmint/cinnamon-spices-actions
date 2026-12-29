@@ -68,11 +68,11 @@ def set_wallpaper(path):
 def load_image(path):
     """Load the image upright, in sRGB, as RGBA."""
     try:
-        img = Image.open(path)
+        # Transpose before loading: Pillow 9.0 fails on TIFF otherwise.
+        img = ImageOps.exif_transpose(Image.open(path))
         img.load()
     except Image.UnidentifiedImageError:
         img = load_with_gdkpixbuf(path)  # HEIC, SVG etc.
-    img = ImageOps.exif_transpose(img)
 
     if img.mode.startswith("I"):  # 16 bit grayscale
         img = Image.fromarray((np.asarray(img).astype(np.uint32) >> 8).clip(0, 255).astype(np.uint8))
@@ -83,7 +83,7 @@ def load_image(path):
             img = ImageCms.profileToProfile(
                 img, ImageCms.ImageCmsProfile(io.BytesIO(icc)), ImageCms.createProfile("sRGB"),
                 outputMode="RGBA" if img.mode == "RGBA" else "RGB")
-        except ImageCms.PyCMSError:
+        except (ImageCms.PyCMSError, OSError):
             pass  # broken profile: keep the colors as they are
     return img.convert("RGBA")
 
@@ -115,17 +115,17 @@ def blurred_background(img, size):
     """Return the blurred image, covering `size`, as a float array."""
     width, height = size
     # Transparent areas get the average color of the image.
-    pixels = np.asarray(img.resize((64, 64), Image.Resampling.BOX), dtype=float)
+    pixels = np.asarray(img.resize((64, 64), Image.BOX), dtype=float)
     alpha = pixels[..., 3:]
     mean = (pixels[..., :3] * alpha).sum((0, 1)) / max(alpha.sum(), 1)
     flat = Image.new("RGBA", img.size, tuple(int(c) for c in mean) + (255,))
     flat.alpha_composite(img)
 
     work = (BLUR_WORK_WIDTH, max(1, round(BLUR_WORK_WIDTH * height / width)))
-    small = ImageOps.fit(flat.convert("RGB"), work, Image.Resampling.LANCZOS)
+    small = ImageOps.fit(flat.convert("RGB"), work, Image.LANCZOS)
     blurred = gaussian_blur(np.asarray(small, dtype=float), BLUR * work[0])
     return np.stack([
-        np.asarray(Image.fromarray(blurred[..., c].astype(np.float32)).resize(size, Image.Resampling.BICUBIC))
+        np.asarray(Image.fromarray(blurred[..., c].astype(np.float32)).resize(size, Image.BICUBIC))
         for c in range(3)], axis=-1)
 
 
@@ -137,7 +137,7 @@ def compose(img, size):
     scale = min(width / img.width, height / img.height, 1)
     if scale < 1:
         img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))),
-                         Image.Resampling.LANCZOS)
+                         Image.LANCZOS)
     left, top = (width - img.width) // 2, (height - img.height) // 2
 
     layer = Image.new("RGBA", size)
@@ -153,8 +153,13 @@ def compose(img, size):
 
 
 def wallpaper_dir():
-    out = subprocess.run(["xdg-user-dir", "PICTURES"], capture_output=True, text=True).stdout.strip()
-    pictures = Path(out or Path.home() / "Pictures")
+    try:
+        out = subprocess.run(["xdg-user-dir", "PICTURES"], capture_output=True, text=True).stdout.strip()
+    except FileNotFoundError:
+        out = ""
+    pictures = Path(out or Path.home())
+    if pictures == Path.home():  # no pictures folder configured
+        pictures = Path.home() / "Pictures"
     if pictures.is_dir():
         # Use an existing folder, whatever its case; "Wallpaper" is preferred.
         found = [p for p in pictures.iterdir()
@@ -164,15 +169,31 @@ def wallpaper_dir():
     return pictures / "Wallpaper"
 
 
+def create_target(folder, stem):
+    """Create a new, empty file without ever overwriting an existing one."""
+    stem = os.fsencode(stem)[:100].decode("utf-8", "ignore")  # file names are limited to 255 bytes
+    name = f"pretty_{stem}-{datetime.now():%Y%m%d-%H%M%S}"
+    target, number = folder / f"{name}.png", 2
+    while True:
+        try:
+            target.touch(exist_ok=False)
+            return target
+        except FileExistsError:
+            target, number = folder / f"{name}-{number}.png", number + 1
+
+
 def main():
     source = Path(sys.argv[1])
     result = compose(load_image(source), primary_screen_size())
     folder = wallpaper_dir()
     folder.mkdir(parents=True, exist_ok=True)
-    # The timestamp avoids overwriting files and makes Cinnamon load the new image.
-    target = folder / f"pretty_{source.stem}-{datetime.now():%Y%m%d-%H%M%S}.png"
-    result.save(target)
-    set_wallpaper(target.resolve())
+    target = create_target(folder, source.stem)
+    try:
+        result.save(target)
+        set_wallpaper(target.resolve())
+    except Exception:
+        target.unlink(missing_ok=True)  # do not leave an unused file behind
+        raise
 
 
 if __name__ == "__main__":
