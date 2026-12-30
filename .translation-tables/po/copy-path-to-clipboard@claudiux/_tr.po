@@ -1,0 +1,11 @@
+# COPY PATH TO CLIPBOARD
+# This file is put in the public domain.
+# claudiux, 2024
+# Serkan ÖNDER <serkanonder@outlook.com> 2025.
+#
+msgid ""
+msgstr ""
+
+#. copy-path-to-clipboard@claudiux.nemo_action.in->Name
+msgid "Copy Path to Clipboard"
+msgstr ""

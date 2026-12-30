@@ -1,0 +1,78 @@
+# INSTALL FONTS
+# This file is put in the public domain.
+# anaximeno, 2024
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: install-fonts@anaximeno 0.1.1\n"
+"Report-Msgid-Bugs-To: https://github.com/linuxmint/cinnamon-spices-actions/"
+"issues\n"
+"POT-Creation-Date: 2025-02-17 16:58-0500\n"
+"PO-Revision-Date: \n"
+"Last-Translator: Gökhan Gökkaya <wirelessanten@gmail.com>\n"
+"Language-Team: \n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+
+#. metadata.json->name
+#. install-fonts@anaximeno.nemo_action.in->Name
+#. text.py:14
+msgid "Install fonts"
+msgstr "Yazı tiplerini kur"
+
+#. text.py:16
+msgid "Fonts were installed successfuly!"
+msgstr "Yazı tipleri başarıyla kuruldu!"
+
+#. text.py:18
+msgid "Fonts could not be installed!"
+msgstr "Yazı tipleri kurulamadı!"
+
+#. text.py:20
+msgid "Some fonts could not be installed!"
+msgstr "Bazı yazı tipleri kurulamadı!"
+
+#. text.py:22
+msgid "Updating fonts cache..."
+msgstr "Yazı tipi önbelleği güncelleniyor..."
+
+#. text.py:25
+msgid ""
+"Could not update fonts cache.\n"
+"The installation of the fonts may not take immediate effect."
+msgstr ""
+"Yazı tipi önbelleği güncellenemedi.\n"
+"Yazı tiplerinin kurulumu hemen etkili olmayabilir."
+
+#. text.py:29
+msgid "Post installation issues"
+msgstr "Kurulum sonrası sorunu"
+
+#. text.py:32
+msgid ""
+"Some similar fonts are already installed.\n"
+"What should be done in this case?"
+msgstr ""
+"Bazı benzer yazı tipleri zaten kurulu.\n"
+"Bu durumda ne yapmak istersiniz?"
+
+#. text.py:35
+msgid "Cancel"
+msgstr "İptal"
+
+#. text.py:37
+msgid "Ignore"
+msgstr "Gözardı et"
+
+#. text.py:39
+msgid "Override"
+msgstr "Üstüne yaz"
+
+#. metadata.json->description
+#. install-fonts@anaximeno.nemo_action.in->Comment
+msgid "Install selected fonts to your system account."
+msgstr "Seçilen yazı tiplerini sistem hesabınıza kurun."
