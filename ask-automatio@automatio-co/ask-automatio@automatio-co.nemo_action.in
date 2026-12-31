@@ -1,0 +1,8 @@
+[Nemo Action]
+_Name=Ask Automatio about this file
+_Comment=Ask the Automatio AI agent a question about a text file
+Exec=<ask-automatio@automatio-co/ask-automatio.py %F>
+Icon-Name=system-search-symbolic
+Selection=s
+Mimetypes=text/*;application/json;application/xml;
+Dependencies=zenity;python3;
