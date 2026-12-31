@@ -1,0 +1,7 @@
+{
+    "description": "Open Linux Mint's Superlight System Monitor from desktop right-click context menu",
+    "uuid": "superlight-system-monitor@Copious",
+    "name": "Superlight system monitor",
+    "author": "Copious",
+    "version": "1.0"
+}

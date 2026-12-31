@@ -1,0 +1,7 @@
+[Nemo Action]
+_Name=Superlight System Monitor
+Exec=superlight
+Icon-Name=superlight
+Selection=None
+Extensions=any;
+Conditions=desktop;
